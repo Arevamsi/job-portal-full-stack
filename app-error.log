@@ -1,0 +1,29 @@
+2026-04-26T09:39:43.207+05:30  INFO 2864 --- [main] com.jobportal.JobPortalApplication       : Starting JobPortalApplication v0.0.1-SNAPSHOT using Java 25.0.1 with PID 2864 (C:\Users\vamsi\Desktop\milestone_poj2\target\job-portal-0.0.1-SNAPSHOT.jar started by vamsi in C:\Users\vamsi\Desktop\milestone_poj2)
+2026-04-26T09:39:43.237+05:30  INFO 2864 --- [main] com.jobportal.JobPortalApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-04-26T09:39:45.132+05:30  INFO 2864 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-26T09:39:45.238+05:30  INFO 2864 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 90 ms. Found 3 JPA repository interfaces.
+2026-04-26T09:39:46.220+05:30  INFO 2864 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-26T09:39:46.244+05:30  INFO 2864 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-26T09:39:46.245+05:30  INFO 2864 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-04-26T09:39:46.314+05:30  INFO 2864 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-26T09:39:46.314+05:30  INFO 2864 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2890 ms
+2026-04-26T09:39:46.653+05:30  INFO 2864 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-26T09:39:46.847+05:30  INFO 2864 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-26T09:39:46.948+05:30  INFO 2864 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-26T09:39:47.658+05:30  INFO 2864 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-26T09:39:47.736+05:30  INFO 2864 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-26T09:39:48.204+05:30  INFO 2864 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1c6e3ff9
+2026-04-26T09:39:48.209+05:30  INFO 2864 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-26T09:39:48.348+05:30  WARN 2864 --- [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-26T09:39:48.351+05:30  WARN 2864 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-04-26T09:39:50.839+05:30  INFO 2864 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-26T09:39:51.070+05:30  INFO 2864 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-26T09:39:52.392+05:30  INFO 2864 --- [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-26T09:39:54.400+05:30  INFO 2864 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-04-26T09:39:55.472+05:30  INFO 2864 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-04-26T09:39:55.545+05:30  INFO 2864 --- [main] com.jobportal.JobPortalApplication       : Started JobPortalApplication in 13.32 seconds (process running for 14.27)
+2026-04-26T09:40:14.327+05:30  INFO 2864 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-26T09:40:14.328+05:30  INFO 2864 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-26T09:40:14.334+05:30  INFO 2864 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-04-26T09:40:36.273+05:30  WARN 2864 --- [http-nio-8080-exec-5] o.a.c.util.SessionIdGeneratorBase        : Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [385] milliseconds.
+2026-04-26T09:40:36.280+05:30  WARN 2864 --- [http-nio-8080-exec-4] o.a.c.util.SessionIdGeneratorBase        : Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [933] milliseconds.
